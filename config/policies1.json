@@ -1,0 +1,35 @@
+{
+  "tenant_1": {
+    "read_document": {
+      "allowed_document_ids": [
+        "doc_1",
+        "doc_2"
+      ]
+    },
+    "search_database": {
+      "allowed_datasets": [
+        "ani_readonly"
+      ]
+    },
+    "send_email": {
+      "allowed_recipients": [
+        "you@tildaresearch.com",
+        "me@tildaresearch.com"
+      ],
+      "confidential_recipients": [
+        "security@tildaresearch.com"
+      ]
+    },
+    "execute_command": {
+      "approved_commands": [
+        "health_check",
+        "status_check"
+      ]
+    },
+    "api_call": {
+      "approved_services": [
+        "tilda-research-api"
+      ]
+    }
+  }
+}

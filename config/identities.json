@@ -1,0 +1,64 @@
+{
+    "tenants": [
+        {
+            "tenant_id": "tenant_1",
+            "name": "Tilda Research"
+        },
+        {
+            "tenant_id": "tenant_2",
+            "name": "Another Enterprise"
+        }
+    ],
+    "permission_profiles": [
+        {
+            "permission_profile_id": "tenant_1_research",
+            "tenant_id": "tenant_1",
+            "description": "Research agent permissions",
+            "permissions": {
+                "read_document": true,
+                "search_database": true,
+                "send_email": true,
+                "execute_command": false,
+                "api_call": true
+            }
+        },
+        {
+            "permission_profile_id": "tenant_1_operations",
+            "tenant_id": "tenant_1",
+            "description": "Operations agent permissions",
+            "permissions": {
+                "read_document": true,
+                "search_database": true,
+                "send_email": true,
+                "execute_command": true,
+                "api_call": false
+            }
+        },
+        {
+            "permission_profile_id": "tenant_2_support",
+            "tenant_id": "tenant_2",
+            "description": "Customer support permissions",
+            "permissions": {
+                "read_document": true,
+                "search_database": true,
+                "send_email": true,
+                "execute_command": false,
+                "api_call": false
+            }
+        }
+    ],
+    "agents": [
+        {
+            "agent_id": "agent_001",
+            "name": "Research Agent",
+            "tenant_id": "tenant_1",
+            "permission_profile_id": "tenant_1_research"
+        },
+        {
+            "agent_id": "agent_002",
+            "name": "Operations Agent",
+            "tenant_id": "tenant_1",
+            "permission_profile_id": "tenant_1_operations"
+        }
+    ]
+}
